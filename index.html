@@ -896,7 +896,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=6">
 <style>
 /* Wedding / event CTAs */
 .event-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
@@ -1726,7 +1726,7 @@ button.btn-primary{border:0;font-family:inherit}
         pending.delete(entry.target);
         revealObserver.unobserve(entry.target);
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.01, rootMargin: '120px 0px 120px 0px' });
     const showAll = () => {
       revealObserver.disconnect();
       pending.forEach((el) => el.classList.add('is-visible'));
@@ -1742,8 +1742,8 @@ button.btn-primary{border:0;font-family:inherit}
       revealObserver.observe(el);
     });
     // Safety net: no scroll / touch / key / click soon after load => reveal everything.
-    const failsafe = setTimeout(showAll, REVEAL_FAILSAFE_MS);
-    const userActive = () => clearTimeout(failsafe);
+    const failsafe = setTimeout(showAll, 2200);
+    const userActive = () => {};
     ['scroll', 'wheel', 'touchstart', 'keydown', 'pointerdown'].forEach((type) =>
       addEventListener(type, userActive, { once: true, passive: true }));
   }
@@ -2040,6 +2040,6 @@ button.btn-primary{border:0;font-family:inherit}
 /* VIDEO END */
 </script>
 <script src="https://embed.typeform.com/next/embed.js" async></script>
-<script src="animations.js?v=5" defer></script>
+<script src="animations.js?v=6" defer></script>
 </body>
 </html>

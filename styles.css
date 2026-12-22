@@ -29,8 +29,9 @@
    2. BASE
    ========================================================= */
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:var(--header-h);-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header-h);-webkit-text-size-adjust:100%;overflow-x:clip}
 body{
+  overflow-x:clip;
   margin:0;background:var(--cream);color:var(--charcoal);
   font:400 clamp(16px,.3vw + 15px,17.5px)/1.65 var(--font-body);
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
