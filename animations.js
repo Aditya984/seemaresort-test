@@ -164,6 +164,7 @@
       const canvas = document.createElement('canvas');
       canvas.className = 'nye-fireworks';
       canvas.setAttribute('aria-hidden', 'true');
+      canvas.style.display = 'none';
       nyePanel.insertBefore(canvas, nyePanel.firstChild);
       const ctx = canvas.getContext('2d');
       const particles = [];
@@ -183,6 +184,7 @@
       const loop = () => {
         if (!particles.length) {
           ctx.clearRect(0, 0, canvas.width, canvas.height);
+          canvas.style.display = 'none';
           running = false;
           return;
         }
@@ -226,6 +228,8 @@
           });
         }
         if (!running) {
+          canvas.style.display = 'block';
+          resizeCanvas();
           running = true;
           requestAnimationFrame(loop);
         }
