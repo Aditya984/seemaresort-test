@@ -324,6 +324,11 @@
           <option value="elite">Elite Room</option>
           <option value="premium">Couple Deluxe Premium Room</option>
           <option value="family">Family Executive Room</option>
+          <option value="delight">Delight Room</option>
+          <option value="studio">Studio Room</option>
+          <option value="family_deluxe">Family Deluxe Room</option>
+          <option value="super_deluxe">Super Deluxe Room (Couple/Family)</option>
+          <option value="deluxe_suite_family">Deluxe Suite Family Room</option>
         </select>
       </div>
       <div class="est-row">
@@ -359,10 +364,15 @@
   document.body.appendChild(estDialog);
 
   const RATES = {
-    cottage: { name: 'Deluxe Suite Couple Cottage', ap: 7500, ro: 5500, perPerson: false },
-    elite:   { name: 'Elite Room', ap: 6000, ro: 3000, perPerson: false },
-    premium: { name: 'Couple Deluxe Premium Room', ap: 6500, ro: 3500, perPerson: false },
-    family:  { name: 'Family Executive Room', ap: 3300, ro: 5500, perPerson: true }
+    cottage:             { name: 'Deluxe Suite Couple Cottage', ap: 7500, ro: 5500, perPerson: false },
+    elite:               { name: 'Elite Room', ap: 6000, ro: 3000, perPerson: false },
+    premium:             { name: 'Couple Deluxe Premium Room', ap: 6500, ro: 3500, perPerson: false },
+    family:              { name: 'Family Executive Room', ap: 3300, ro: 5500, perPerson: true },
+    delight:             { name: 'Delight Room', ap: 5500, ro: 3000, perPerson: false },
+    studio:              { name: 'Studio Room', ap: 6000, ro: 3500, perPerson: false },
+    family_deluxe:       { name: 'Family Deluxe Room', ap: 3000, ro: 4500, perPerson: true },
+    super_deluxe:        { name: 'Super Deluxe Room (Couple/Family)', ap: 7000, ro: 4500, perPerson: false },
+    deluxe_suite_family: { name: 'Deluxe Suite Family Room', ap: 3500, ro: 6000, perPerson: true }
   };
 
   const updateEstimate = () => {
