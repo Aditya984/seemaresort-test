@@ -258,12 +258,12 @@
         { t: '12:00 PM', title: 'Check-In', sub: 'Welcome & Pool Access' },
         { t: '1:30 PM', title: 'Buffet Lunch', sub: 'Veg & Non-Veg Spread' },
         { t: '5:00 PM', title: 'Evening Hi-Tea', sub: 'Tea, Coffee & Snacks' },
-        { t: '8:30 PM', title: 'Gala Dinner', sub: 'Unlimited Buffet' },
+        { t: '8:30 PM', title: 'Buffet Dinner', sub: 'Veg & Non-Veg Spread' },
         { t: '8:30 AM -> 10:00 AM', title: 'Breakfast & Out', sub: 'Fresh Morning Spread' }
       ],
       slot2: [
         { t: '5:00 PM', title: 'Check-In', sub: 'Evening Hi-Tea Ready' },
-        { t: '8:30 PM', title: 'Gala Dinner', sub: 'Unlimited Buffet' },
+        { t: '8:30 PM', title: 'Buffet Dinner', sub: 'Veg & Non-Veg Spread' },
         { t: '8:30 AM', title: 'Breakfast', sub: 'Fresh Morning Spread' },
         { t: '1:30 PM', title: 'Buffet Lunch', sub: 'Full Afternoon Meal' },
         { t: '3:00 PM', title: 'Late Check-Out', sub: 'Relaxed Departure' }
