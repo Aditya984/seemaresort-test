@@ -1,0 +1,38 @@
+{
+  "deluxe-suite-couple-cottage": {
+    "ap": 7500,
+    "room": 5500
+  },
+  "elite-room": {
+    "ap": 6000,
+    "room": 3000
+  },
+  "couple-deluxe-premium-room": {
+    "ap": 6500,
+    "room": 3500
+  },
+  "family-executive-room": {
+    "ap": 3300,
+    "room": 5500
+  },
+  "delight-room": {
+    "ap": 5500,
+    "room": 3000
+  },
+  "studio-room": {
+    "ap": 6000,
+    "room": 3500
+  },
+  "family-deluxe-room": {
+    "ap": 3000,
+    "room": 4500
+  },
+  "super-deluxe-room-couple-family": {
+    "ap": 7000,
+    "room": 4500
+  },
+  "deluxe-suite-family-room": {
+    "ap": 3500,
+    "room": 6000
+  }
+}
