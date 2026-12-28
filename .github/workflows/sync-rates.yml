@@ -1,0 +1,29 @@
+name: Sync room rates
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: sync-rates
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sync_rates.py
+        env:
+          RATES_CSV_URL: ${{ vars.RATES_CSV_URL }}
+      - name: Commit and republish if prices changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/rates.json
+          git diff --cached --quiet && exit 0
+          git config user.name "rate-sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update room rates"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Pages rebuild was not requested"
